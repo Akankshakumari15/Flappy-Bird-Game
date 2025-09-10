@@ -1,0 +1,32 @@
+/* Body with pink background */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: black; /* pink background */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* Game container with 4:3 aspect ratio for equal gaps */
+#game-container {
+    width: 90vw;                 /* take 90% of viewport width */
+    max-width: 800px;            /* optional max width */
+    aspect-ratio: 4 / 3;         /* match game ratio (800/600) */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    border: 8px solid white;
+}
+
+/* Phaser canvas responsive inside container */
+#game-container canvas {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    display: block;
+}
